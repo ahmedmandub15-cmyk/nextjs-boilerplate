@@ -1,0 +1,20 @@
+{
+  "allowed_pairs": ["SOL/USDC"],
+  "max_trade_pct": 1,
+  "max_trade_usdc": 10,
+  "max_slippage_bps": 30,
+  "paper_fee_bps": 10,
+  "stop_loss_pct": 2,
+  "take_profit_pct": 4,
+  "min_liquidity_usd": 1000000,
+  "min_volume_24h_usd": 500000,
+  "max_snapshot_age_s": 90,
+  "max_quote_age_s": 45,
+  "max_consecutive_losses": 3,
+  "max_connection_errors": 3,
+  "fee_reserve_sol": 0.01,
+  "poll_seconds": 60,
+  "max_news_age_hours": 36,
+  "max_macro_age_days": 45,
+  "macro_blackout_hours_after_release": 12
+}

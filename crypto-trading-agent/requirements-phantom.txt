@@ -1,0 +1,2 @@
+# Solo para conexión MCP. Paper requiere únicamente la biblioteca estándar.
+mcp==1.26.0

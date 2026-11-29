@@ -1,0 +1,9 @@
+{
+  "name": "phantom-spot-agent-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Conector MCP opcional para la cartera dedicada de Phantom",
+  "dependencies": {
+    "@phantom/cli": "3.0.3"
+  }
+}
